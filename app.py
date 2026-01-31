@@ -375,8 +375,8 @@ with st.form("add_step"):
     step_idx = st.session_state.next_step_index
 
     step_desc = st.text_area(
-        f"Step {step_idx} instruction",
-        placeholder=f"Step {step_idx}: Describe this instruciton step",
+        f"Step {step_idx} instructions",
+        placeholder=f"Step {step_idx}: Describe this instruction step",
         key=f"step_desc_{step_idx}",
     )
 
